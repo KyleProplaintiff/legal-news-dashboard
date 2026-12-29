@@ -1,6 +1,244 @@
 {
   "fetches": [
     {
+      "date": "2026-12-29",
+      "fetchedAt": "2026-12-29T00:50:33.922Z",
+      "articleCount": 21,
+      "articles": [
+        {
+          "title": "Legal AI in 2026: Can the Work Withstand Scrutiny?",
+          "source": "Law.com",
+          "date": "December 29, 2026",
+          "summary": "Legal AI in 2026: Can the Work Withstand Scrutiny?&nbsp;&nbsp;Law.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORW1GMDYyNFp6MnBrZXJlMTh0WDRPLUY2Zm1vYUxfWThkUzI0MDJQUUxQYUhaQ3U5YWs3d29nN1N2QWhFakNvb3ZHRGIzMTdIcWpUR1hUM3kxdk9FT0I1NjAzX3h1X0swWUkxRlJ1d0Q1cXFINms0NS1BcXJLUjhDbnNiTVZKcnhUTW9DZE1TcjFhYy1VMXVsV1prNE5sanM?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 9
+        },
+        {
+          "title": "Arizona Licenses An AI-Native Law Firm Without Mentioning AI",
+          "source": "Legal 500",
+          "date": "December 29, 2026",
+          "summary": "Arizona Licenses An AI-Native Law Firm Without Mentioning AI&nbsp;&nbsp;Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 9
+        },
+        {
+          "title": "AI and Privileged Data at New York Law Firms: The Confidentiality Gap No One Approved",
+          "source": "ACCESS Newswire",
+          "date": "December 29, 2026",
+          "summary": "AI and Privileged Data at New York Law Firms: The Confidentiality Gap No One Approved&nbsp;&nbsp;ACCESS Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2tfbUJNNnhiQlZxNXFUeDBYYzBqaDJ6WFdyYUZxOWdjLUxWNVViS3puOWpZVDVJR3F6LThvWXE1MXY0VFpPZzR6Vzd0WHRabTJmQ195LUFfQzQ0dXJFNF91MllIbUFReXJRLWFvMG9pX2ZZVW56VkZsQy0wQ3RJY3dqUjc4eG9FVjRRN01IRFdqMURVZkc0MG5jdHIzWmZEcnAySFhoVU02ZUc1WkwxVjZ2Q0RIQjVfT3dsYW9aRUgzNG1OOC1LSXpGcFB5dldaNzZkeWpTcTdKdGtQZnB3SDdkUQ?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 9
+        },
+        {
+          "title": "Legal AI adoption accelerates, but unpredictable costs emerge as a concern for firms",
+          "source": "Rhode Island Lawyers Weekly",
+          "date": "December 29, 2026",
+          "summary": "Legal AI adoption accelerates, but unpredictable costs emerge as a concern for firms&nbsp;&nbsp;Rhode Island Lawyers Weekly",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQzFIU3NITkRoMFFULUxpUklRTjZpV2p5QzlsenI2Z0szS2tfWjVMdXhsUGN4QmdBY2lUNGJIUzUzSTFhUHNYemZrTXZvM3pmTUp0TGFHRnJKQUZLYm00NG5yM0k5OE1ESjhYV1ZmLW5FYWp0bnFidURXcjRGV0JsYk1KLV9sLUJxR0dEM0s3Nk1uWjctQm5QcC1MY1pRWml2c2NtTWVwU0tXNElhSnY1TXpTYms0dmVXVDVvTjZvMFZzZTNiV2p3?oc=5",
+          "tags": [
+            "enterprise"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "State+supreme+court+gets+AI+guidance+right",
+          "source": "North Carolina Lawyers Weekly",
+          "date": "December 29, 2026",
+          "summary": "State+supreme+court+gets+AI+guidance+right&nbsp;&nbsp;North Carolina Lawyers Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjZ0YVZJUGhybXhRdXJrYmxaODU4emV1WGlOVTRGOC1YNmx5cUJla1FTQXVLR0tGT2otLVpJUDB3VFI1Q3JfbDhZcDNrdTBwSnFpSEtuLWpFd29yUzJlemM3aXV3VTdySkpJM3B0Tmh4Ymw4Ykc0M2FYMWREcFh2a1BHVDdvREd4WEE?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "The Legal Tech Investors of 2026",
+          "source": "Law.com",
+          "date": "December 29, 2026",
+          "summary": "The Legal Tech Investors of 2026&nbsp;&nbsp;Law.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ282M3VocTdGRV80ZzNNbThKc2NQWHVlMkZzTlpfRllxajRlVmtITFVwVnlGRkNKcGxMQXRpOFZ3aHdCVzIwTi10Vng3eG5KQVRVU0p0TUYyYTFTcnQ2c09TcFIwal9qTmJZdkRydGhmRzB0Wm1wNnViZnVESXp4N2tadDJjUQ?oc=5",
+          "tags": [
+            "funding"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "State supreme court gets AI guidance right",
+          "source": "Michigan Lawyers Weekly",
+          "date": "December 29, 2026",
+          "summary": "State supreme court gets AI guidance right&nbsp;&nbsp;Michigan Lawyers Weekly",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSkpDUENWRkNrSTlkTXhaSWMyRktrTlY1ZjdueTZFdXhPYVpCS1pyZ1ZNTnI4Q3Voc0xLZnVnNFp2R2s0T2JhT2h2U0d6Umd2RkFSTldVS2NlMFl2S2RXcktjZkQ4amEwMDVQMDhZQkNSUTRwRzBySllXQk0xeDFkdnNRZV9OaDFCTUd1US1wU2k?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "New Mexico court AI rules assign duties by role",
+          "source": "NeoTeo",
+          "date": "December 29, 2026",
+          "summary": "New Mexico court AI rules assign duties by role&nbsp;&nbsp;NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkREdVbVpVOGFKM1dXcnNoU0xmY0xPdEx6YjNuVTU2MGtZRUp4SFk1QTdYdzVRbEw1cmdCNDB5SlliWUs0dmQtYXVzN0ZZUzIxUGlpOGxrZkE0d084RS1VbjY1WUE1V0VCcnJmNFdubmFHYTU2b2Y5NnpRY3NqUQ?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "Why the company behind your AI matters as much as the AI itself",
+          "source": "Thomson Reuters Legal Solutions",
+          "date": "December 29, 2026",
+          "summary": "Why the company behind your AI matters as much as the AI itself&nbsp;&nbsp;Thomson Reuters Legal Solutions",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEQ3RlR3YlRTWlNKeGRjaXl4MTREU0gtcnJJZzEtYmJzaXNiYjRja2NwY09jX1otSUVlQ0I3U0pYeGdEX0c0a0l3dzdvYml4X21HNDcyR2lhQ2E0TXlyVEtmdlFoSHUycE5yOXVRdEEwdHlPckpDdnN0YXZnMHltcHprWFRCUQ?oc=5",
+          "tags": [
+            "enterprise"
+          ],
+          "heat": 8
+        },
+        {
+          "title": "In-House Legal Hiring Could Accelerate in 2027 Despite AI and Economic Uncertainty",
+          "source": "Law.com",
+          "date": "December 29, 2026",
+          "summary": "In-House Legal Hiring Could Accelerate in 2027 Despite AI and Economic Uncertainty&nbsp;&nbsp;Law.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUU5Y0Y1Vlg3ZXNlVGlVS0dWSklPdFZOMDc0SHFBTG5iSm5XQ3hiYm13WngtSzdWb0RhazFCRDcwalloVnJuNmo4M2hMT3Zpb2pBV2Z4d2h5bWRkQ3dScDR1OFkzdE5ZUmVpNVRtVTdrRHc5c1dMcXlkeVRVaWFLT3M3SEk5Y3pFRmlOdnF4cmx6U2xwQi1IMUEwRVIxM1Z2VlQ4emtnTVpIeFhjSTQxNXA4NnlxMnJvVFhkbk9FTV9xbjB4?oc=5",
+          "tags": [
+            "enterprise"
+          ],
+          "heat": 7
+        },
+        {
+          "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+          "source": "BBC",
+          "date": "December 29, 2026",
+          "summary": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?&nbsp;&nbsp;BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 7
+        },
+        {
+          "title": "Law firms embrace AI-powered shared workspaces for client collaboration",
+          "source": "ETLegalWorld",
+          "date": "December 29, 2026",
+          "summary": "Law firms embrace AI-powered shared workspaces for client collaboration&nbsp;&nbsp;ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaHJIS293eVhGbDdKUVBhd0hsd19ZdElfZWZQdFJMdmpHUUVFM0FNOElrdzdSaHFSMEt6cFVSU1huUkZVUjAtSk1tTVhseXN3QlpON05OV3ZaazBsVlhfRTZDazNCYkZfTF9keldIM2hjSFhiU3ZadXRodHF2U3d6SndpeGtFYTFQckptcEZXUHRVR19MUlpROWdvbWtXVkg3TFdkQ1JBXy10Rmw2R0hDLXVTR0EzclFCTHd0dm53Y0RhZXNpNjdHeEEzb3Y1ME1SNkEtZW1rZ1M3UW_SAeABQVVfeXFMT1JTUTZwczZ0Ym13Zk5QOUdPT3pQdUZXNjZQSmg5SmpmOGMtQkZJcmdIUm83LU1hZDJHZ0JvQlpURU9xZ3ZwSE94YzdYRWZrZjM1NnZMVlhtQV9hbU9tNjd2QzEwYUdBcHJTWDluaVotY1hSNlZfS1RHSENhX0VTaml1anpXLWNNakwwVkxZS0l6ajdwNW9TMlpOM1hTVEJIaDVGSURIbFdFUHR0d29ZclRFYXNCR0xVWFhQRzlmV3Z4UmRsT0RKTUw3ZmJJWXRvZXZfTDZKUk5OVTRKUXQzZ3A?oc=5",
+          "tags": [
+            "enterprise"
+          ],
+          "heat": 7
+        },
+        {
+          "title": "Does AI create more or less work for NJ courts? Here's the debate",
+          "source": "Bergen Record",
+          "date": "December 29, 2026",
+          "summary": "Does AI create more or less work for NJ courts? Here's the debate&nbsp;&nbsp;Bergen Record",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkxtLVlfZGxLeE14cGRsbFdISnk2cnBlTW83cFctZ0diYWlsRF83RmQ0c0JRV3dra2I3aFNXMUN6ZWNKd1NGMnVfOXg0UFNZQ3NraTdQQzBaWEtYVW1IUENhMUtZZDBSSERJUWNDYU1MbjdGc3Njb1NFZmNDaXdPUmxSWTM5QUZnZFFFaVcxZ1dLMlZJMFF1Q3ZPdzg5c2xORXhaemhMd1V2LUtGWG81SVVPUXdobXc?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 6
+        },
+        {
+          "title": "AI Is Changing Construction Disputes. Are We Keeping Up?",
+          "source": "Legal 500",
+          "date": "December 29, 2026",
+          "summary": "AI Is Changing Construction Disputes. Are We Keeping Up?&nbsp;&nbsp;Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmd1SDRVRzBuX0ZVZkhCaEtJd0tiT2hodTdHOFZmM0ZmbEI3UWNmUGNwMWlSTExkaC1fTEFya29PS0NYcVE3elRLenQxMkZDWWozeU41YjdrYXhnTTVCcmFUMmIyT19VMFNteDhhRHEzU19iWUVXZDFNeGVYQU1DbDduSDUxMGt4cVRKSW9DWjdDNjVqcmxQM0FfbHFRZi1fWDNiWEN4UDB6OXY0SUstM2JHdlRwREt6ZExWc0RMd2hHV0duVmNDSkhQRk1GTDdM?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 6
+        },
+        {
+          "title": "Legal tech wrapped: My favorite stories of the year",
+          "source": "Business Insider",
+          "date": "December 29, 2026",
+          "summary": "Legal tech wrapped: My favorite stories of the year&nbsp;&nbsp;Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOelA5M21lTm5XSWVRMzZwX3h2c0xVS1ZCNkdhbjVzNEtqeEU1OVJaVy1FNUY2d0dPYmJUT25WVmotTjduamZ4R0gwZEJKNEVzVnRvTnZNX1NBWjdrR1NTZ1BYakIzTTlSbmVHUkUzNHZ1djNkanhOTVVwSVQ4N1N5WDhLWkIzTENjQnA3MHdWcUducFZvWjBpcjRkcw?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 5
+        },
+        {
+          "title": "FinTech Is Moving At Agentic Speed: Can The Lawyers Keep Up?",
+          "source": "Legal 500",
+          "date": "December 29, 2026",
+          "summary": "FinTech Is Moving At Agentic Speed: Can The Lawyers Keep Up?&nbsp;&nbsp;Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNExvS1haekY3ZS1lN3FvdllUdmpmM2F3bHZqZGRvQ3puQl9JSEJtMW5tTnlnOEtZWkQwYU40SGFSbnltRVZIRHB3NW43YWZJajVBOUZUX2U0Ti1lRzVyMEljRGE2dVJ1QTdfRG9RTVlmSTMzblBGc2FKaUlTdmJoRDhmakkzWnNlaVVmamNJeEphNEdibDloV01CbEtQTnUxMjR5X3ItV1lkYng2cHNxa3N2SC1xTHI3dFNuNmZTLXE1VkVY?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 5
+        },
+        {
+          "title": "China Proposes New Export Controls On AI, Biomedicine And Photovoltaic Technologies",
+          "source": "Legal 500",
+          "date": "December 29, 2026",
+          "summary": "China Proposes New Export Controls On AI, Biomedicine And Photovoltaic Technologies&nbsp;&nbsp;Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQjFCdXVCUjVMOUNqWE1QQ1EwdjFkTHV2V1lkSDVmNmt3MmZwQ0RBTHRtcWx4NlRvZjlPSUx1SDhmYWNPOEVDT3ZHcDFLN0VVZVpIbmJTaUI5X2JIZ0o0UW1oZEVwSjFRcnhuRFhST3J2RFp6RHBOLTY5bVZMQUk1X0NKTHptZVBIOERkbV9qZndJYzhwbW1GeDRCQ3BfLUdXQW1GYkY5LWlZRklpT2d3RHNSSnlNV2ZIcTRPeTdEdkFuWXphaGhhZW5XUTNhNEw1VDZXc3FleXJfTFkx?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 5
+        },
+        {
+          "title": "6 in 10 Americans say AI should shrink their legal bill",
+          "source": "KMVU FOX 26 Medford",
+          "date": "December 29, 2026",
+          "summary": "6 in 10 Americans say AI should shrink their legal bill&nbsp;&nbsp;KMVU FOX 26 Medford",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYUhXNW5pLVNtRE1IenpyYi1vbjNBTlkzVWJfbFlqVlVyY0p4VlJuQ3ZDVDU5UE1jak15TkoxLUlwV0NEd0hjd2h3QzNVai1HMzBsbUFQVDYwM2dCN2VpSlJHakRtT3F3UWtITi1vMTljNFZuUm1RZTQ2anotSjdkMTFSRm1oSW52S1dIWEJlQW5manNVcUJpVDIyRXJhTTBjcEsyUjc3U0NQSnJGRTNRQ3hYOE13QlplMVVHT1pndWpDT0JpbVR0UFJMWGpSZmJYbGI3Nm13?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 4
+        },
+        {
+          "title": "Legal Tech’s Buzziest Buzzwords of 2026",
+          "source": "Law.com",
+          "date": "December 29, 2026",
+          "summary": "Legal Tech’s Buzziest Buzzwords of 2026&nbsp;&nbsp;Law.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWlVXbkUyNHk3MTF2RmJmck9vZ1FrbUdYY1dJNkJ0ZEo5TEhxQWt6R0lTUERFWnA0cnNYcUdyQUJfYld6SlNfNC1kLXJ5bkRhUktEUVZ1a2VtZ3BHYTJPY1FyMkxoZVBUR1NmU0k1d0VuTlUxS3NMRUdoaENhekZyOXBsdUszc2ZfdnloUw?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 4
+        },
+        {
+          "title": "The Next Cyberattack Could Be Powered By AI. Is Your Business Ready?",
+          "source": "Legal 500",
+          "date": "December 29, 2026",
+          "summary": "The Next Cyberattack Could Be Powered By AI. Is Your Business Ready?&nbsp;&nbsp;Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSF9wUENvaE9fYzB1Mmp5ako4YUNJMVphZUluR2Y1RzVwbFdoUWl1Q1BXeXZOVHRCdzFxQnJtTnZpeDZabmtOVzF5cGg3ald2ekM4Q3pOZTNGTXNwZU54WTJBWDhYSGZ1MXl1LWkyc0xCRjFYLVd3ZWczQUZ5U3czM05tZWxxTUFIbXFoUUVZRWdkQ2luVFhjT1o5REJGbzNTaWV2X2lfOUVYS3E0dUNRRzJjLVNSUWh4RC0xU0RvNA?oc=5",
+          "tags": [
+            "regulation"
+          ],
+          "heat": 4
+        },
+        {
+          "title": "AI in 2027: 'Einstein creating relativity' moment 'not far' away",
+          "source": "Yahoo Finance",
+          "date": "December 29, 2026",
+          "summary": "AI in 2027: 'Einstein creating relativity' moment 'not far' away&nbsp;&nbsp;Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2kyTnhvbXhnLXhBcnQ4M2x6NEhsS0djdHRLenJuVnQxRWR0cjFYXzdEX0l0SkIzTTVfSHVYSjJ1UUp0M0NBM2JSNlJJRWluSUh4anpZeVBwQ0Qzd25Xeng5VnFNenM5dXBfR3BoQXI0YkRMMWxkUEdrWDhBWEZmS0JBbzNkNVUtQXoydHpRY0tHeFNHX1JncXkyTk5lZjV1UnF1azhaX2U1QQ?oc=5",
+          "tags": [
+            "research"
+          ],
+          "heat": 3
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "fetchedAt": "2026-12-25T21:47:50.024Z",
       "articleCount": 15,
@@ -36824,299 +37062,6 @@
           "date": "August 18, 2026",
           "summary": "IN-HOUSE ROUNDTABLE: Banking on the future&nbsp;&nbsp;| Asian Legal Business",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGpaWUpZWnNTN3I4d3lSdjhtamljb0theDhseHpreWJ1WEJxX1FvVk9JTzBhTVBBdFB2T1pldVN1dG1UUno1aW02QzV0MF9ZRTh2QUpKVjlDUjQ0eHNZM3FYLUxMLXVxVUZ5Y3RwOUFWTE1tNUQ0RHFxRWlpbDl3aWp3?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 4
-        }
-      ]
-    },
-    {
-      "date": "2026-08-17",
-      "fetchedAt": "2026-08-17T17:22:20.980Z",
-      "articleCount": 26,
-      "articles": [
-        {
-          "title": "AI-generated lawsuits are flooding the courts. Lawyers are paying the price",
-          "source": "SmartCompany",
-          "date": "August 17, 2026",
-          "summary": "AI-generated lawsuits are flooding the courts. Lawyers are paying the price&nbsp;&nbsp;SmartCompany",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3ktUTExdThkUFBqQkxqODRLbHc2OVJiZTRaUm9za3hzR2U0SDlZemZOaGxlUmxsMjh6Wk1XZU9FemNwNjB0NGFGdWVYRzU5NG1ST2tjVGUwZ2N3NUI3SHozbFNCMHZ0SWQ5eHZiX0VNd2k5NWl1a3pwUDNhRXh3Zk16TXNKX1VWQ2VvaUVFOGdJaG5LVU9pTXRHMW1aZjlvWVNUb2VNbHJMNXVkWHg2UUZXNGVoZw?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Filevine launches free version of LOIS legal AI platform",
-          "source": "Michigan Lawyers Weekly",
-          "date": "August 17, 2026",
-          "summary": "Filevine launches free version of LOIS legal AI platform&nbsp;&nbsp;Michigan Lawyers Weekly",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkh1d3hrR0k4MGI5Sk96ZW81aFpQY3JxSUtlVjZYS3BuckFBeUJqOG5tYlNYSnlVem93RDJiUjgzSEp2WnNIQ0RYYnV0UWYzNjlXT0E3cERJQWt3cTBaN1BIMWVjYjUtd2dVckl6YmJLb2R3SzFkVi1QYlk2dkpWTnJNYWJ5TlpkTDRjSnpIRWt3QWZ1?oc=5",
-          "tags": [
-            "product"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "SRA has received 42 reports of potential AI misuse in past year",
-          "source": "globallegalpost.com",
-          "date": "August 17, 2026",
-          "summary": "SRA has received 42 reports of potential AI misuse in past year&nbsp;&nbsp;globallegalpost.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORzRXLVVxdHNNLWpsQnFVQXJnRUlXLU8wT3VWWHJ1UmNIdTFEb2RzUjJPWEoycDNTNzU5bTMxNVdaTzlkV0k3ZWdrQ0V4Q2ZvRDhXY3VuSDlNdHVELXg4V1BrZnhfTVVXNm1QR3VuN0NyVXdCaXhoaTIxRkEwdmZUVEJSVW9iOVhzeFhPUnQ2NWRwLXBhZWpraGgxOEtWQWJLZ0tiRkZQQlJrUHBjSkRyag?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Aderant Launches iTimekeep Integration with Harvey, Turning AI-Powered Legal Work into Billable Time",
-          "source": "Business Wire",
-          "date": "August 17, 2026",
-          "summary": "Aderant Launches iTimekeep Integration with Harvey, Turning AI-Powered Legal Work into Billable Time&nbsp;&nbsp;Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUTJPa1Nmcl81VVBxc1JEYV92UHgxaTQwSkRsY3lDS0Q3NEt1b1JtaHNVeXJuTzR5V3FFMzQtSkhhd2JKVk9rc2g1Yk5NSjJLLVlpRGZPUHFrMUxWTnhHWmFiQlVVbk52bjIxUGxnZ29udHZJVlJKZUdITjBYLTMzZjNRNFc5bC1CUGV1QnUxU0lQTURVU1ZEQ183UWVGemgtTzVESnB5akNWaHJ1QlpVa0VYVXZOUXF5SEQ2dlNCYmlUaDljVmhSMTQwbGQwaE8zV3pYSjRYdGluNmtnMWo3MkJydC12THc0RUtJYg?oc=5",
-          "tags": [
-            "product"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Legora Seeks $10bn-Plus as Harvey Eyes $15bn",
-          "source": "Lawyer Monthly",
-          "date": "August 17, 2026",
-          "summary": "Legora Seeks $10bn-Plus as Harvey Eyes $15bn&nbsp;&nbsp;Lawyer Monthly",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVpzeDhicG1yYWlOSWdJVldYbXB5ZGEwb3hURE5GSzBUZzB2b1JYdGhfb1cycWl3OVh5dlFjR3JBVVc3WVIzYXBiUmc3M0VhVkJvTGVieC0zdFJDNEIzME02enNtVnJ6cE9BM1doRi0xOGhCalpLNU00MkNxUDBzU3daVjhabFFTSTBmNg?oc=5",
-          "tags": [
-            "funding"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Quebec man must pay $1K over using fake AI-generated legal cases, court rules - Montreal",
-          "source": "Global News",
-          "date": "August 17, 2026",
-          "summary": "Quebec man must pay $1K over using fake AI-generated legal cases, court rules - Montreal&nbsp;&nbsp;Global News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEdEMUliX3hmVmNadXlNd001eVdaRzBZWmIxYVFwblVWd1VXeDhkbDFmdWNaU3Z2ODdaQWs5OUNON0c5ZU5tT3RZUzE2TWlLMEVGLWllMVMyZE54ZGtqb2VGdWVhS0xaT3RpdkNTSTJhMV9WS3VkbWF4cG1RZmN0blprMTJvaW5ZYndEUC1R?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Man Used AI to Challenge Eviction, But It Fabricated Court Citations: What the Court Decided",
-          "source": "sud.ua",
-          "date": "August 17, 2026",
-          "summary": "Man Used AI to Challenge Eviction, But It Fabricated Court Citations: What the Court Decided&nbsp;&nbsp;sud.ua",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkRQdWFiWExBdm53bkNTdGtoU091MFVXVnFFaWdaZ2M4Z1BCanF4N2c0UXFPajVLRUZIYWEzdG1MWXA2RHdjTzAzbFViZVRqU2ttdjI2clMwckF2N20wbW1xVkxVZ3ZES3BUdlFORFZYMUV1RXFzbi0zVGpEZDYzQkNDZ1ozSmJLMmVNRmRfeHdWWnNUdU1hRmQ2MzJHMFNCb29qMGVzSnc1dFYwMjIyS3BnVllQaXh1WkJxa214clVibVRVc1hpUGtUT00tQ1F0cXRPSVBn?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "SRA issues AI hallucination warning after 42 reports of potential misuse",
-          "source": "globallegalpost.com",
-          "date": "August 17, 2026",
-          "summary": "SRA issues AI hallucination warning after 42 reports of potential misuse&nbsp;&nbsp;globallegalpost.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR3p2MnVUSjM2TENwdGE0Zi1SRC0tb2dPY1oySkZxLWY0V1NrRm1OZVBROGtydjBZV0VfdHFiNUVNNUZJQUZOdjU5MHlLNEZwRmlxV0V2dWdWV2hBbENNUDhWREFkdTNqUE1kWFU2cGppbC1ZNUdaWkQzYVhHdUlJeWJjUjZaTEgxbEpUNVUtVmFSRlBYc3RCVEY4ZGs2Q3BCMGtSUy1EX203TnhYY0E5NjVSOGt6aFMxMy1OMg?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 9
-        },
-        {
-          "title": "Debevoise Hires 2 Former Davis Polk Attorneys For AI Practice",
-          "source": "Law360",
-          "date": "August 17, 2026",
-          "summary": "Debevoise Hires 2 Former Davis Polk Attorneys For AI Practice&nbsp;&nbsp;Law360",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeG9Va2dQNjNFVkFBSUxSUUJ6eEFqQzVDS1YxdC1rRlZlUGNYbjdSUjBJdlRZaTBVcnNHdUZZRFF4ekp2dURlVnBRdXRLVkdXZ0hNUTdWNnZJRlljUmdCTXByV0hTb0lWQnV1UHg0bEZVQlB5cmJzUEplYUxEZUl3WXhfdWFGNFhyRUFBWHRFb25qeUVhbzEyRWdwc0pEY1JudTlR0gFWQVVfeXFMT2tjMVIzRno4YjRkcHgtM0pvN3dVX1I0ZVJCRERNX09LOXFWd3pPc1dLNWhOVzhlV1lVcVZHTWpJdTgxbVZNYk11VnVtMHFKQnl4Y09YS0E?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "BenchPath Launches Statewide Today! Florida Court & Procedural Intelligence",
-          "source": "lawnext.com",
-          "date": "August 17, 2026",
-          "summary": "BenchPath Launches Statewide Today! Florida Court & Procedural Intelligence&nbsp;&nbsp;lawnext.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1pyYkpRc0lfb2hhamRJR2pYUVJ6THg4QjUwOEJVTFlFUnk5Mmx6TGZ4RlRDQW5RdEJzNldNcDBCYUJ4XzNZQkZTbnVHU0FpQzZweXNzTXdDUFdwY2lOM045cVFsc3RZMTY0Nmd3MlA1OUYtLWVxRURLR1lKTlczalhycUZ4ZEl3UnZCSTQ1MGxIV2I2aF85bVp2WHd2NVRuNHhSeU56enV4eWc1S3c?oc=5",
-          "tags": [
-            "product"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "AI Is Fundamentally Changing When, Why, and How Companies Build Legal Teams",
-          "source": "The National Law Review",
-          "date": "August 17, 2026",
-          "summary": "AI Is Fundamentally Changing When, Why, and How Companies Build Legal Teams&nbsp;&nbsp;The National Law Review",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjdDOWlzdUg0aG8ybk1EdXR5Q04xdGtYMi01bC1MeWkxZkU0UUY2N05GckszV1Q3MngxN2puaXFvMFZTUk83UHo1dXhJbXpyczdsMmpfUUk4NXNXUndLSEQ4QVcybEtidW9xRTBUXzFPUFN5VmR1U0NORl9JQTdMVDlkeWRTdE9sSE56LWpkLXRmQ29XR0E3dEtvaGJfbUtnYlAtdU530gGrAUFVX3lxTE1hMjJKbjB5VGx1cXlpY0hCUnR3NVdQbUtocDRYT0E0N0ZjN2ZUYUNkQy1hY1ZLRS1OVXFSN0VNUUpkclpvSWEyN2IwTnZuQjF1QmdXUzl3Q3o0OWtLOXBGMGY5SjRwYnRQQURBY19tQjNybWltRnlEaWtub2lhWHNFMG9pMEJiR2VEZlVzVVNLeEY2X1FINXM0eVJ4Nml4Qkt2ZjMwNWhucnBMYw?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "Legal Departments Move From Testing AI to Governing It",
-          "source": "PYMNTS.com",
-          "date": "August 17, 2026",
-          "summary": "Legal Departments Move From Testing AI to Governing It&nbsp;&nbsp;PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWlhVWY1SGFUUThkZ0R6VjVnajZJamVHaTBKNHpSMXVKNm1ZVDA5WWVMYmFNVndhQTFOdVJMSkFrMFd4OUthUDJpdEZyd1ZEdENHY25WSElFS3NzVU8yTDZiZ21ocFo1VWZXRjRPX212ajRZY1Q0MVNZWXZRaW5nVVVmb2pzeUk4eUkzVTk3Y0o4aWtkUm9Za1c5c2dFYktiOTZPb25WUTlDTGU5dkc0WXFR?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "Legal AI Evolves in Australia: Law Firms Take AI From Use Cases to Workflows",
-          "source": "Law.com",
-          "date": "August 17, 2026",
-          "summary": "Legal AI Evolves in Australia: Law Firms Take AI From Use Cases to Workflows&nbsp;&nbsp;Law.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc21rU2U1c0UwamhPRzFMWE9ic3ZNZUJVUTBuQ2FCZXVDOVhnbFZYbnBpcFRLb3hfaEtndVlzU3BBWlppNkdzY2UwMEdJai13RUI2Zk12aFYxWTZXaHcybTJ5WHVhZ1lvMW1lSmttTjg3N0Y1RzZrTXlZdkh1MElZZmx4ZFBKU3ZKd0plSFlNSk81QWZDdm1DdkE3QnFIeEdYV3ZUdHZ4a2lCMGVMemNwUU05QzV6VXlVSFo1cDRCTFZUY1h4Q3hkeW5n?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "Man Tried to Prompt Engineer His Way to a Legal Victory. It Didn't Work.",
-          "source": "PCMag Middle East",
-          "date": "August 17, 2026",
-          "summary": "Man Tried to Prompt Engineer His Way to a Legal Victory. It Didn't Work.&nbsp;&nbsp;PCMag Middle East",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ljWm1YNVBObTJDcEdKMXRnOE9GRThRT08tQUNST29jczhycXhOdC1sa2otaUxpNDlPMkRsTjZpbjJaRmg3YlV5QXl5N2lPRjdic3d0Q0xBV0tSejg2OTNEbm1BdG1KcU9NMjNWQm8wWXNUTHBzaFV0d3p0VGstSWVEOGIzMmFuU2tQQlpBWVFrTzJZSkZrWVA0eVpscDFPMDNzRA?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "Thomson Reuters: First Production-Ready Thomson LLM Delivers Very Strong Evaluation Results As Big 3 Growth Outlook Rises To 9.5%-10%",
-          "source": "Pulse 2.0",
-          "date": "August 17, 2026",
-          "summary": "Thomson Reuters: First Production-Ready Thomson LLM Delivers Very Strong Evaluation Results As Big 3 Growth Outlook Rises To 9.5%-10%&nbsp;&nbsp;Pulse 2.0",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUFJFWmFtd2hkekJoYWlFc2FycFdQdXdFM2JzZEVfZEV1OE8wUUMyOVVvTGxxNFA1eEJlU3BUYWZ1WjZOSkZPWjdvQXVRZ3pBR0xBQWxPZVo5cWRTdkJqbGpNYWtpRGRnaGI4cVJhWGhzRDNXNzg5UW5GcFUyTFB5SVhSOWNkekMyV3JIa0NQYU1pSzc0eVkzTmFidkZPamdNQUNvZ2VXNGlSY09vT2tlZ0x6Njk5bzg3dE1uMFdndUppT3kxclFnam9vZ1ZaZ21lYVhrSEgtaDhJTEF0ZHlZMXZwS2HSAeoBQVVfeXFMUGN2VTZtbkxSYlJpLUNzeWVfNU9NYmI1YkU2VDdYajhSSVF3LXR0a2JwbnZRMW5nTzJxME5DbWR0VWlzN2NhaGFrbGd1ai1VVjljU1N6MDgxS200QXpCdG5HQjc1TDNsTjF1eU9LLV9DbldZOHEwdVo1RDY2aHNrd0RTN0pNUTRDNm1IaThNVXJuQ0xrcEFlREdLaGRnNFZabEZjb2VCQjRTZjhXOGxsZFpnck1QXzdwVjUyMG9maDR0ZjhpNVdYRGtrOGlYZWUzTGQzbGFNaWJPZUdRTnNKajQwQnoyb1pvM2RR?oc=5",
-          "tags": [
-            "product"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "The AI Problem at Law Firms Isn't Hallucination. It's Honesty.",
-          "source": "Yahoo Finance",
-          "date": "August 17, 2026",
-          "summary": "The AI Problem at Law Firms Isn't Hallucination. It's Honesty.&nbsp;&nbsp;Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlRFdzBGV3hzTDBERi1idTJKZURjQ3g1dm1zeVdWa3F4Wl84cF9hQkFxeUlfVGNmWjhnZ0xBQl9QV0RGUTF3aFFfQzJ3RGh3SFRvYWw2bE8wVEVyQnJESm9sbl9lU3J4Y2ZuODJYdFkzWllGRS16bktIbm1KRXR1TjBsWkhsUjE1V3pHbFVkSU1nRkU?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 8
-        },
-        {
-          "title": "Why account setup matters more than generative AI tools for lawyers",
-          "source": "Wisconsin Law Journal",
-          "date": "August 17, 2026",
-          "summary": "Why account setup matters more than generative AI tools for lawyers&nbsp;&nbsp;Wisconsin Law Journal",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbl9PVHRWTG16dXBhT2ppVUZKamdzd3pjUlhRMV9ldUVLaXo5Zm5QVkcxbEVVY3VCeHZwclVRbHUtUUg1RGZHX254dFNxZjIxOERKTE9TX21BWlFBSTZ4SVRrMFpaaS02NU9KSnpSQWZsWHRibHRVUTNlU01KNHRhbi16X2o5dEhsc3RoZmtJSlA0ejZZeVdZeDVJWkRodS1FYzROVDZPOFA?oc=5",
-          "tags": [
-            "product"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "Elite Cloud Customers to Outnumber On-Premises for the First Time in Company History as Law Firms Build for AI",
-          "source": "Business Wire",
-          "date": "August 17, 2026",
-          "summary": "Elite Cloud Customers to Outnumber On-Premises for the First Time in Company History as Law Firms Build for AI&nbsp;&nbsp;Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMXcybVpvc3IyNzU3SWQzVFd2NmlsSE1nWlJGS2ZMMllhd0pZcVIwVlB3anE3bGQ4UjlhWkI5N0xLV0dkYmhLendPZ1VtU0RoTmtHTVFqZ0R4a3Mta2JiYTl2cGJZVEJXT2V1OUs4VmNvd0xCVFNBYWxYYmFYdUF4Zy1mMjNKOW1HNjVXajlTNVFfRC14ZGVlalFzN3NIMUVMemxleDhWMnVnTUNacEk4M25SU0RzMTlicUh3b1dqaEFOVDhQN1JHWTM0WFY3NUt5bm1MNnpFZUoxTXJnUGtkRUtNS0ZSbnhsUmt3YWl1UTFWTVBPc3BwV3hRVQ?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "‘Not here to protect lawyers’: How AI could be used for good in court",
-          "source": "AFR",
-          "date": "August 17, 2026",
-          "summary": "‘Not here to protect lawyers’: How AI could be used for good in court&nbsp;&nbsp;AFR",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1dLc3JXX2ZlRnZsQXl4eFBqNTZIX0JkdlBUZl9pZEtsQ0F2cmlILVVYSnRsQmcxWDcteXhLbTdQMWZMaTZzc0NXT2ZUTXlPRVUxaU1qcWYwVUdCRFBodS1JRjcxUWI1QkgtVXJTbGVLeVVtZjgzUnpmc0xEWExlRDRMQXZ1bHZDR2VSenA4dTEwVXZXTlZpVExadHNkeWJfWjNoVlUzdXNoOXktaHI2aHg0amFaVVRZMl9yYzBfNEc2eG1YSUI0aQ?oc=5",
-          "tags": [
-            "regulation"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "Harvey wants to define Big Law’s newest career path - Non",
-          "source": "Non-Billable",
-          "date": "August 17, 2026",
-          "summary": "Harvey wants to define Big Law’s newest career path&nbsp;&nbsp;Non-Billable",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kX0dzRlpLNUNGWllITllFX0R6a0dwak5kVXRZdjFUZzlFRXp1VlZPbXJUTTVaTlczck1pZUpMQl91RmV6RHdqXzF6OEQ5UjJrS0hKV05MaE5MdkJrcDE5VWR4ZEZzSHZ1WkdSV1RwMUFyT1gtX0lF?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "Culture Still Eats AI For Breakfast – Workday Survey",
-          "source": "Artificial Lawyer",
-          "date": "August 17, 2026",
-          "summary": "Culture Still Eats AI For Breakfast – Workday Survey&nbsp;&nbsp;Artificial Lawyer",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWx5YTJ2bU55T0JBY0V4b0VKMXpkdVlPekxTSHhtaWxhNGl2eUpMMFVlc2ZPT1BWX1lQeTZ0SlhiRzNvek41VC1JZkM3RGpMQVN0QlpiNkU4YlR1cTNJTjEtOEhwZGNFa0ZCZk1BUFlYZ2x4V2NZMUsxMnlqa2NuUi1sN2FFUmR2c0loV2ktbU9DQ3ZzOEtoeVF3NA?oc=5",
-          "tags": [
-            "research"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "The AI hiring myth: Why AI decision-makers are the real law firm recruiting risk",
-          "source": "Thomson Reuters",
-          "date": "August 17, 2026",
-          "summary": "The AI hiring myth: Why AI decision-makers are the real law firm recruiting risk&nbsp;&nbsp;Thomson Reuters",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PYXBOd1pnb1g3Z0dkaWhDRnktOU5SYUJyYkpnX1g1ZlR4OEtvSzhxdmdYSzlDSWtDdEwzWjVvLVhHUnZGODlkSUFVeUpWOXpPLXRZeEV4U2RXWWc0dzJtSTdyb0lSLTY1V2FRWHJnT0I1Z2dEX3c?oc=5",
-          "tags": [
-            "research"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "What Will Clients Still Pay Lawyers For When AI Can Do The Work?",
-          "source": "LawFuel",
-          "date": "August 17, 2026",
-          "summary": "What Will Clients Still Pay Lawyers For When AI Can Do The Work?&nbsp;&nbsp;LawFuel",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFd1aExVd3ZNZzhnRGNzaVJRZVdGc0tqclB1Smk2eExpQ2NUTGZ2d1BKQ3pTVF92MmpNZl9zNzEyYmN2VnhLbVM3ZHNNdGFXMHNlWUllMnBLX0V6SWpXR2tvWHJvM2hZQ0ZJTkluRUpBNktKVVhqVEd1c21nRExJYW56am9wWkpNY3BNMldGM1oyUQ?oc=5",
-          "tags": [
-            "research"
-          ],
-          "heat": 7
-        },
-        {
-          "title": "C Street Expands Law Firm Optimization Practice With Deneese Walia Levin",
-          "source": "citybiz",
-          "date": "August 17, 2026",
-          "summary": "C Street Expands Law Firm Optimization Practice With Deneese Walia Levin&nbsp;&nbsp;citybiz",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzNPV1NaanNaNllrc2FHWnJYVlZZYXV4UG0ta3VsU2ZZbThhZ1M1R09JV0pHcUI3QzRwVGJwNFR4bWFzeDg4X2NEdW1SR0NBS2F6NXhYX2hodVBWVnBrNFFWdG1VbzNDRnZOUzJ0OFZ6YXZPV0xnNmQtX1ZsVFp0bEs0djgtb2drR3BVa3lqWXpzZ1NWV1N3eWF3ZlJTOHUwMVlYQjJ0dklXZ0IwanZhbw?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 6
-        },
-        {
-          "title": "IN-HOUSE ROUNDTABLE: Banking on the future",
-          "source": "| Asian Legal Business",
-          "date": "August 17, 2026",
-          "summary": "IN-HOUSE ROUNDTABLE: Banking on the future&nbsp;&nbsp;| Asian Legal Business",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGpaWUpZWnNTN3I4d3lSdjhtamljb0theDhseHpreWJ1WEJxX1FvVk9JTzBhTVBBdFB2T1pldVN1dG1UUno1aW02QzV0MF9ZRTh2QUpKVjlDUjQ0eHNZM3FYLUxMLXVxVUZ5Y3RwOUFWTE1tNUQ0RHFxRWlpbDl3aWp3?oc=5",
-          "tags": [
-            "enterprise"
-          ],
-          "heat": 5
-        },
-        {
-          "title": "Featuring Brian LaBovick on The Firm Report Podcast Discussing Culture Killers and Law Firm Bottlenecks",
-          "source": "The National Law Review",
-          "date": "August 17, 2026",
-          "summary": "Featuring Brian LaBovick on The Firm Report Podcast Discussing Culture Killers and Law Firm Bottlenecks&nbsp;&nbsp;The National Law Review",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMjF6elJuNmlnOGJtTHoyNkVLMW43aUYwd1Q5TGVQOWVHb0s2MHk2bW1qcE1sdi1uN3Z0Y25QUm56SVI1bVZDR1B6QThTaEhjLVRsc3hDeDlYWm9oR015MHM4ejh3UGFacnVIZDJ3d3hhOVlGMWNsRHBRYXJYbmMyb1B4ZDc0MnpsMkJnY0pwSERrT0Q0dXZ3YU8wbFpRQ0RsU3VHY1B3UGdpVklQMnNZS1lnWFprUQ?oc=5",
           "tags": [
             "enterprise"
           ],
